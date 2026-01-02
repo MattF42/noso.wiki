@@ -3,6 +3,7 @@ Welcome to the nosoR wiki!
 The initial work will be done on the nosoR-dev branch.
 
 This will get to a stage that can bootstrap testnet.
+Initial validation work is likely to be done via a regtest network
 
 Tasks:
 
