@@ -15,6 +15,9 @@ Tasks:
 * 50% PoS / 40% PoW / 10% DevFee (DF - 1% to Foztor, 9% to multi-sig wallet)
 * Max supply 21,000,000 NOSOR 
 * Initial block reward: 12 NOSOR
-* Halving schedule: Halving every 630,720 blocks (~3 years) - actual 50% reduction in emission -  NB To be further discussed
+* Halving schedule: Halving every 630,720 blocks (~3 years) - actual 50% reduction in emission
+
+NB - we will not use the platform MN_RR feature:
+ consensus.MN_RRHeight = 999999999; // MN_RR NOT USED ON NOSOR
 
 
