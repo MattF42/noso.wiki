@@ -17,7 +17,7 @@ Tasks:
 * Initial block reward: 12 NOSOR
 * Halving schedule: Halving every 630,720 blocks (~3 years) - actual 50% reduction in emission
 
-NB - we will not use the platform MN_RR feature:
+NB - we will not use the platform MN_RR feature (at least at launch as it complicates things):
  consensus.MN_RRHeight = 999999999; // MN_RR NOT USED ON NOSOR
 
 
