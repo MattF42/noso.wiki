@@ -25,7 +25,7 @@ Jan 10th update:
 
 Get multi-sig wallet prepared for community fund/multi-sig wallet
 Read to stand up testnet.
-Commit 4b552714d9102974138834e22d20feb9c828c0f7 on nosoR-dev passes basis functional tests.
+Commit 6063b79d7944bf6638f71cb0077915888a4a92d0 on nosoR-dev passes basis functional tests.
 
 
 
